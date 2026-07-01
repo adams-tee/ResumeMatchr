@@ -1,0 +1,96 @@
+{
+  "name": "Tee",
+  "email": "tee.dev@email.com",
+  "github_url": "https://github.com/teeada",
+  "linkedin_url": "https://linkedin.com/in/teeada",
+  "skills": [
+    { "name": "Python", "category": "Language" },
+    { "name": "JavaScript", "category": "Language" },
+    { "name": "Java", "category": "Language" },
+    { "name": "Angular", "category": "Frontend Framework" },
+    { "name": "React", "category": "Frontend Framework" },
+    { "name": "Node.js", "category": "Backend" },
+    { "name": "Spring Boot", "category": "Backend Framework" },
+    { "name": "RESTful API", "category": "Interface" },
+    { "name": "FastAPI", "category": "Interface" },
+    { "name": "AWS", "category": "Cloud" },
+    { "name": "Ansible", "category": "DevOps" },
+    { "name": "Docker", "category": "DevOps" },
+    { "name": "CI/CD", "category": "Backend" },
+    { "name": "MongoDB", "category": "Database" },
+    { "name": "MySQL", "category": "Database" },
+    { "name": "LangChain", "category": "AI/LLM" },
+    { "name": "OpenAI", "category": "AI/LLM" },
+    { "name": "TensorFlow", "category": "AI/ML" },
+    { "name": "Pandas", "category": "ML" },
+    { "name": "NumPy", "category": "ML" },
+    { "name": "scikit-learn", "category": "ML" }
+  ],
+  "experience": [
+    { "type": "Freelance",
+      "company": "Aye Eye",
+      "role": "AI Engineer",
+      "location": "Remote",
+      "start_date": "2025-10",
+      "end_date": "Present",
+      "bullet_points": [
+        "Trained and validatted predictive machine learning models with scikit-learn to support descision making.",
+        "Developed automation scripts to reduce manual processing time and improve workflow efficiency.",
+        "Engineerd voice recognition and natural language processing models using Python and TensorFlow, enabling accurate speech-to-text conversion and sentiment analysis."
+      ]
+    },
+    {
+      "type": "Full Time",
+      "company": "Tech Corp",
+      "role": "Security Engineer",
+      "location": "Remote",
+      "start_date": "2024-04",
+      "end_date": "2025-01",
+      "bullet_points": [
+        "Implemented docker based containerization for enterprise Linux VMs inmplemented with security monitoring tools (Splunk), streamlining deployment processes.",
+        "Built automated software provisioning pipelines using Python and Ansible, ensuring repeatable, reliable virtual environments using VMware."
+      ]
+    },
+    {
+      "type": "Full Time",
+      "company": "TechSolutions",
+      "role": "Fullstack Developer",
+      "location": "Remote",
+      "start_date": "2021-04",
+      "end_date": "2025-01",
+      "bullet_points": [
+        "Engineered enterprise web applications in Java within a service-based architecture, contributing to the UI migration.",
+        "Developed resuable React components to replace Angular modules.",
+        "Contributed to internal unit testing for efficient ADA web standards.",
+        "Collaborated with cross-functional teams to translate Figma desings into responsive UI."
+
+      ]
+    },
+    {
+      "type": "Full Time",
+      "company": "University Tech",
+      "role": "Tutor",
+      "location": "Remote",
+      "start_date": "2020-04",
+      "end_date": "Present",
+      "bullet_points": [
+        "Developed learning plans for web development students.",
+        "Facilitated hands-on coding sessions and provided mentorship to students, fostering a collaborative learning environment.",
+        "Lead code reviews and provided constructive feedback to help students improve their coding skills."
+      ]
+    },
+        {
+      "type": "Full Time",
+      "company": "Business to Business",
+      "role": "Tutor",
+      "location": "Remote",
+      "start_date": "2020-04",
+      "end_date": "Present",
+      "bullet_points": [
+        "Enhanced features for six Wordpress B2B sites, improving user experience and functionality.",
+        "Developed custom PHP plugins and APIs to improve internal and external functionality.",
+        "Incorporated SEO strategies to improve site visibility."
+      ]
+    }
+  ]
+}
