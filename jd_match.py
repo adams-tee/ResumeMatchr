@@ -71,5 +71,5 @@ Willingness and availability for occasional travel based on project requirements
     # Calculate the score
     score = calculate_match_score(my_semantic_profile, mock_job)
     print("\n" + "="*40)
-    print(f"🎯 MATCH SCORE FOR JOB: {score * 100:.2f}%")
+    print(f"🎯 MATCH SCORE FOR JOB POSTING: {score * 100:.2f}%")
     print("="*40)
